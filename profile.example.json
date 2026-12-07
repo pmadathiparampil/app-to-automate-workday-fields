@@ -1,0 +1,106 @@
+{
+  "_notes": [
+    "Copy this file to profile.json (the app does this for you on first run) and replace the sample data with yours.",
+    "Dates: MM/YYYY for jobs, YYYY for schools. Leave a value as \"\" to skip that field.",
+    "Education 'school' and 'field_of_study' are searches tried in order; 'pick' is a regex the chosen result must match.",
+    "'degree' is a list of dropdown choices tried in order. Set \"skip\": true to leave a school out."
+  ],
+  "personal": {
+    "first_name": "Jane",
+    "last_name": "Doe",
+    "email": "jane.doe@example.com",
+    "phone": "555-555-0100",
+    "address_line_1": "123 Main St",
+    "city": "Springfield",
+    "postal_code": "12345",
+    "linkedin": "https://www.linkedin.com/in/jane-doe-example/"
+  },
+  "work_experience": [
+    {
+      "title": "Data Analyst",
+      "company": "Example Corp",
+      "location": "Remote",
+      "current": true,
+      "from": "03/2024",
+      "to": "",
+      "description": [
+        "Built Python and SQL pipelines that cleaned and validated weekly sales data",
+        "Automated monthly reporting in Power BI, cutting manual prep time"
+      ]
+    },
+    {
+      "title": "Business Analyst",
+      "company": "Sample Industries",
+      "location": "Chicago, IL",
+      "current": false,
+      "from": "06/2021",
+      "to": "02/2024",
+      "description": [
+        "Gathered requirements and documented processes for a CRM migration",
+        "Reconciled financial reports against source systems"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "name": "State University",
+      "school": [
+        {
+          "search": "State University",
+          "pick": "state university"
+        }
+      ],
+      "degree": [
+        "Bachelors",
+        "Bachelor of Science",
+        "Bachelor"
+      ],
+      "field_of_study": [
+        {
+          "search": "Information Systems",
+          "pick": "information systems"
+        },
+        {
+          "search": "Business",
+          "pick": "business"
+        }
+      ],
+      "gpa": "3.5",
+      "from": "2017",
+      "to": "2021"
+    },
+    {
+      "name": "Online Institute of Technology",
+      "school": [
+        {
+          "search": "School Not Listed",
+          "pick": "not listed"
+        },
+        {
+          "search": "Other",
+          "pick": "^other\\b"
+        }
+      ],
+      "school_name_if_not_listed": "Online Institute of Technology",
+      "degree": [
+        "Masters",
+        "Master of Science",
+        "Master"
+      ],
+      "field_of_study": [
+        {
+          "search": "Computer Science",
+          "pick": "computer science"
+        }
+      ],
+      "gpa": "",
+      "from": "2025",
+      "to": ""
+    }
+  ],
+  "websites": [
+    "https://example.github.io",
+    "https://github.com/example"
+  ],
+  "bullet_prefix": "• "
+}
